@@ -10,4 +10,4 @@ spec:
       containers:
       - name: external-dns
         image: registry.k8s.io/external-dns/external-dns:v0.20.0
-        args: [--source=service, --provider=inmemory, --inmemory-zone=example.test, --domain-filter=example.test, --registry=txt, --txt-owner-id=rtz-scn-edns, --namespace=rtz-scn-edns, --interval=1m]
+        args: [--source=service, --provider=inmemory, --inmemory-zone=example.test, --domain-filter=example.test, --registry=txt, --txt-owner-id=rtz-scn-edns-blue, --namespace=rtz-scn-edns, --interval=1m]
