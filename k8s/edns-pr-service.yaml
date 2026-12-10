@@ -1,0 +1,8 @@
+apiVersion: v1
+kind: Service
+metadata:
+  name: s4-ttl
+  namespace: rtz-scn-edns
+  annotations: {external-dns.alpha.kubernetes.io/hostname: ttl.example.test, external-dns.alpha.kubernetes.io/ttl: 500ms}
+  labels: {rtz-scenario: edns-s4}
+spec: {clusterIP: None, selector: {app: s4-app}, ports: [{port: 80}]}
